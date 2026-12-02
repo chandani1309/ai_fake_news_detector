@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+numpy
+requests
+gradio
+beautifulsoup4
